@@ -1,0 +1,37 @@
+{
+  "models": [
+    "autoint",
+    "excelformer",
+    "ftt",
+    "t2gformer",
+    "saint"
+  ],
+  "alphas": [
+    1.2,
+    1.5,
+    2.0
+  ],
+  "seed_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "max_epoch": 200,
+  "batch_size": 1024,
+  "n_bins": 2,
+  "use_float": true,
+  "configurations_per_dataset": 26,
+  "successful_seed_fits": 30030
+}

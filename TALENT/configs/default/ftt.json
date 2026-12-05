@@ -1,0 +1,33 @@
+{
+    "ftt": {
+        "model": {
+            "token_bias": true,
+            "n_layers": 3,
+            "d_token": 192,
+            "n_heads": 8,
+            "d_ffn_factor": 1.3333333333333333,
+            "attention_dropout": 0.2,
+            "ffn_dropout": 0.1,
+            "residual_dropout": 0.0,
+            "activation": "reglu",
+            "prenormalization": false,
+            "initialization": "kaiming",
+            "kv_compression": null,
+            "kv_compression_sharing": null,
+            "attention_normalizer": "softmax",
+            "entmax_alpha": 1.5,
+            "learnable_alpha": false,
+            "alpha_min": 1.01,
+            "alpha_max": 3.0,
+            "alpha_init": 1.5,
+            "alpha_granularity": "global",
+            "entmax_backend": "dense",
+            "attention_temperature": 1.0
+        },
+        "training": {
+            "lr": 0.0001,
+            "weight_decay": 1e-05
+        },
+        "general": {}
+    }
+}

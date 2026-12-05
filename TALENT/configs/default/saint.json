@@ -1,0 +1,33 @@
+{
+    "saint": {
+        "model": {
+            "depth": 6,
+            "heads": 8,
+            "dim": 32,
+            "attn_dropout": 0.0,
+            "ff_dropout": 0.0,
+            "attentiontype": "colrow",
+            "cont_embeddings": "MLP",
+            "attention_normalizer": "softmax",
+            "entmax_scope": "none",
+            "entmax_alpha": 1.5,
+            "entmax_alpha_col": null,
+            "entmax_alpha_row": null,
+            "learnable_alpha": false,
+            "separate_role_alpha": false,
+            "alpha_min": 1.01,
+            "alpha_max": 3.0,
+            "alpha_init": 1.5,
+            "alpha_granularity": "global",
+            "alpha_col_init": 1.5,
+            "alpha_row_init": 1.5,
+            "entmax_backend": "dense",
+            "attention_temperature": 1.0
+        },
+        "training": {
+            "lr": 0.0001,
+            "weight_decay": 0.01
+        },
+        "general": {}
+    }
+}

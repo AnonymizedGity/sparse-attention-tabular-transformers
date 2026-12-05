@@ -1,0 +1,1 @@
+This source distribution adapts the TALENT framework and its five published model implementations. The original MIT license is retained in LICENSE. Upstream project: https://github.com/LAMDA-Tabular/TALENT. The fixed Triton operator is provided by the separately installed AdaSplash package, under its own license.

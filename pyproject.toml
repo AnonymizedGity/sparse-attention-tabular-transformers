@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "fixed-entmax-tabular"
+version = "1.0.0"
+description = "Focused reproduction code for fixed entmax in five tabular transformers"
+requires-python = ">=3.10"
+dynamic = ["dependencies"]
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+[tool.setuptools.packages.find]
+include = ["TALENT*", "paper*", "analysis*"]
+[tool.setuptools.package-data]
+TALENT = ["configs/**/*.json"]

@@ -1,0 +1,101 @@
+{
+  "softmax": {
+    "model": {
+      "attention_normalizer": "softmax",
+      "entmax_scope": "none",
+      "learnable_alpha": false,
+      "separate_role_alpha": false,
+      "entmax_backend": "dense"
+    }
+  },
+  "column_1_2_triton": {
+    "model": {
+      "attention_normalizer": "entmax",
+      "entmax_scope": "column",
+      "entmax_alpha": 1.2,
+      "learnable_alpha": false,
+      "separate_role_alpha": false,
+      "entmax_backend": "triton"
+    }
+  },
+  "column_1_5_triton": {
+    "model": {
+      "attention_normalizer": "entmax",
+      "entmax_scope": "column",
+      "entmax_alpha": 1.5,
+      "learnable_alpha": false,
+      "separate_role_alpha": false,
+      "entmax_backend": "triton"
+    }
+  },
+  "column_2_0": {
+    "model": {
+      "attention_normalizer": "entmax",
+      "entmax_scope": "column",
+      "entmax_alpha": 2.0,
+      "learnable_alpha": false,
+      "separate_role_alpha": false,
+      "entmax_backend": "dense"
+    }
+  },
+  "row_1_2_triton": {
+    "model": {
+      "attention_normalizer": "entmax",
+      "entmax_scope": "row",
+      "entmax_alpha": 1.2,
+      "learnable_alpha": false,
+      "separate_role_alpha": false,
+      "entmax_backend": "triton"
+    }
+  },
+  "row_1_5_triton": {
+    "model": {
+      "attention_normalizer": "entmax",
+      "entmax_scope": "row",
+      "entmax_alpha": 1.5,
+      "learnable_alpha": false,
+      "separate_role_alpha": false,
+      "entmax_backend": "triton"
+    }
+  },
+  "row_2_0": {
+    "model": {
+      "attention_normalizer": "entmax",
+      "entmax_scope": "row",
+      "entmax_alpha": 2.0,
+      "learnable_alpha": false,
+      "separate_role_alpha": false,
+      "entmax_backend": "dense"
+    }
+  },
+  "both_1_2_triton": {
+    "model": {
+      "attention_normalizer": "entmax",
+      "entmax_scope": "both",
+      "entmax_alpha": 1.2,
+      "learnable_alpha": false,
+      "separate_role_alpha": false,
+      "entmax_backend": "triton"
+    }
+  },
+  "both_1_5_triton": {
+    "model": {
+      "attention_normalizer": "entmax",
+      "entmax_scope": "both",
+      "entmax_alpha": 1.5,
+      "learnable_alpha": false,
+      "separate_role_alpha": false,
+      "entmax_backend": "triton"
+    }
+  },
+  "both_2_0": {
+    "model": {
+      "attention_normalizer": "entmax",
+      "entmax_scope": "both",
+      "entmax_alpha": 2.0,
+      "learnable_alpha": false,
+      "separate_role_alpha": false,
+      "entmax_backend": "dense"
+    }
+  }
+}

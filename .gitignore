@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+results/
+analysis_outputs/
+data/
+.triton_cache/
+*.log
+.env*
+*.pdf
+*.zip
